@@ -27,6 +27,20 @@ Five sections, in this order:
 
 Written to show the team member at their best: skilled, proactive, AI-savvy. Uses real data only — no invented outcomes. Favours concrete language: "shipped", "automated", "delivered" over "worked on" or "helped with".
 
+## Format rules — non-negotiable
+
+- Start every bullet with a strong past-tense verb (Shipped / Built / Automated / Sent / Delivered / Presented / Resolved), except section 4, which is forward-looking and imperative (Ship / Run / Finalise / Complete / Continue)
+- Max 35 words per bullet; 3–5 bullets per section; section 3 gets 1 bullet maximum
+- Total word count is a hard limit of 280–380 words — if a draft comes in over 400, rewrite it from scratch rather than trim lines
+
+## Narrative, not technical
+
+- Describe outcomes and value, never implementation — no commit hashes, function/script/file names, SQL specifics, or step-by-step technical description
+- No technical IDs anywhere: no ticket/email/offer IDs, promo codes, GIDs, or internal send-code names
+- Never write "Claude", "AI agent", or "the script" — write outcomes only. Section 1 can still say "AI-powered" / "automation" conceptually, since that section is explicitly about AI use
+- Condense repetitive routine work (e.g. builds completed across multiple markets) into a single summary line rather than listing every instance, ID, or date
+- Skip micro-tasks that are pure noise (a single tweak, a one-off check) — but always include anything communicated externally (an escalation, a report sent, a fix handed to another team), even if the underlying task was small
+
 ## Session log
 
 Claude writes a comment to your Asana session log task at the end of each significant work session. This is the primary source for section 1 (AI use). The remote routine reads these comments every Friday before drafting.

@@ -83,6 +83,15 @@ Generate [Name]'s weekly 5/15 report and post it to Asana. Today is Friday.
 - Frame real work in its best light: 'shipped', 'automated', 'delivered', 'led' — never 'worked on'.
 - Never invent outcomes. Base everything on data you gather.
 
+## Format rules — non-negotiable
+- Start every bullet with a strong past-tense verb, except section 4 (forward-looking, imperative: Ship / Run / Finalise / Complete / Continue).
+- Max 35 words per bullet; 3–5 bullets per section; section 3 gets 1 bullet maximum.
+- Total word count is a hard limit of 280-380 words — if a draft exceeds 400, rewrite from scratch rather than trim.
+- Narrative, not technical: describe outcomes and value, never implementation. No commit hashes, function/script/file names, SQL specifics, ticket/email/offer IDs, GIDs, or internal send-code names.
+- Never write 'Claude', 'AI agent', or 'the script' — write outcomes only. Section 1 can say 'AI-powered' / 'automation' conceptually since it's explicitly about AI use.
+- Condense repetitive routine work (e.g. builds completed across multiple markets) into one summary line instead of listing every instance, ID, or date.
+- Skip pure-noise micro-tasks, but always include anything communicated externally (an escalation, a report sent, a fix handed to another team) even if the task itself was small.
+
 ## Step 1 — Establish dates
 Work out this week's Monday–Friday date range (ending today, Friday).
 
